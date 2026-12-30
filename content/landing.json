@@ -1,0 +1,313 @@
+{
+  "lanes": [
+    {
+      "n": "Build Engine",
+      "c": 2,
+      "u": "features shipped",
+      "w": [
+        [
+          "Idea: let people book online",
+          "Booking page, built and tested"
+        ],
+        [
+          "Bug: cart empties on refresh",
+          "Cart fixed and tested"
+        ],
+        [
+          "Add a monthly report",
+          "Monthly report is live"
+        ]
+      ]
+    },
+    {
+      "n": "Content Engine",
+      "c": 9,
+      "u": "posts out",
+      "w": [
+        [
+          "Topic: why orders get missed",
+          "3 posts written and posted"
+        ],
+        [
+          "Voice note, 2 minutes",
+          "Video script, ready to film"
+        ],
+        [
+          "Last week’s numbers",
+          "Best post reused on LinkedIn"
+        ]
+      ]
+    },
+    {
+      "n": "Lead Engine",
+      "c": 31,
+      "u": "leads found",
+      "w": [
+        [
+          "Reddit post asking for help",
+          "Lead researched, reply sent"
+        ],
+        [
+          "New founder on LinkedIn",
+          "Intro message sent"
+        ],
+        [
+          "X thread on slow hiring",
+          "Lead added with notes"
+        ]
+      ]
+    },
+    {
+      "n": "Partner Engine",
+      "c": 6,
+      "u": "follow-ups",
+      "w": [
+        [
+          "12 possible partners",
+          "4 good fits, pitches sent"
+        ],
+        [
+          "No reply since Monday",
+          "Follow-up sent"
+        ],
+        [
+          "Partner wants a one-pager",
+          "One-pager sent"
+        ]
+      ]
+    },
+    {
+      "n": "Delivery Desk",
+      "c": 14,
+      "u": "updates sent",
+      "w": [
+        [
+          "14 open client tasks",
+          "Client update sent"
+        ],
+        [
+          "Feedback from Friday’s call",
+          "3 tasks added to the plan"
+        ],
+        [
+          "Release day",
+          "Release notes sent"
+        ]
+      ]
+    }
+  ],
+  "teams": [
+    [
+      "Leadership",
+      "(CEO, CTO, CMO)",
+      "Sets priorities, decides what to build and where to grow",
+      "Founder Brief",
+      "A daily brief with numbers and what needs your call"
+    ],
+    [
+      "Development",
+      "",
+      "Designs, builds, tests and ships",
+      "Build Engine",
+      "Builds and tests. Nothing goes live before your review"
+    ],
+    [
+      "Growth and content",
+      "",
+      "Finds topics, writes posts and scripts, tracks what works",
+      "Content Engine",
+      "Drafts for every platform. You approve, it posts"
+    ],
+    [
+      "GTM and sales",
+      "",
+      "Finds the right customers and starts the conversation",
+      "Lead Engine",
+      "Finds and researches leads on Reddit, X and LinkedIn, and drafts outreach. You close"
+    ],
+    [
+      "Partnerships",
+      "",
+      "Finds partners, pitches and follows up",
+      "Partner Engine",
+      "Finds partners, drafts pitches and keeps up follow-ups"
+    ],
+    [
+      "Client success and PM",
+      "",
+      "Keeps clients updated, plans work, collects feedback",
+      "Delivery Desk",
+      "Tracks tasks, sends updates and gathers feedback"
+    ]
+  ],
+  "price": {
+    "usd": {
+      "build": "$2,500",
+      "run": "$1,200",
+      "runN": 1200,
+      "sym": "$",
+      "loc": "en-US",
+      "costs": [
+        9000,
+        6000,
+        6500,
+        5000,
+        5000
+      ]
+    },
+    "inr": {
+      "build": "₹60,000",
+      "run": "₹25,000",
+      "runN": 25000,
+      "sym": "₹",
+      "loc": "en-IN",
+      "costs": [
+        120000,
+        60000,
+        60000,
+        50000,
+        45000
+      ]
+    }
+  },
+  "faq": [
+    [
+      "Is the free call really free?",
+      "Yes. It takes 20 to 30 minutes. We send your plan in 2 to 3 hours and show a demo for your case in about a day."
+    ],
+    [
+      "Do you only build the product?",
+      "No. We build mobile apps and software products and maintain them after launch. We also build AI systems that find where time and money are leaking and help you grow revenue."
+    ],
+    [
+      "Do AI systems replace my team?",
+      "They take the repeat work, so one or two people can run what used to take a whole team. You make the decisions."
+    ],
+    [
+      "How long does a build take?",
+      "A first version usually takes 2 to 3 weeks."
+    ],
+    [
+      "Who owns the code?",
+      "You do. We hand it over with clear docs."
+    ],
+    [
+      "How do you set prices?",
+      "The prices shown are starting points. You see your final price before we start."
+    ],
+    [
+      "Who reviews the pre-audit?",
+      "Our AI drafts it, and a person checks every report before it’s sent."
+    ]
+  ],
+  "projects": {
+    "work-ecomai": {
+      "k": "eco",
+      "name": "EcomAI",
+      "tag": "Our own product",
+      "line": "An AI-powered commerce and automation platform that helps businesses go live with a website, app and workflows fast.",
+      "url": "https://ecombharatai.com",
+      "urlT": "Visit EcomAI",
+      "hero": [
+        "orders"
+      ],
+      "built": "One system that brings together a business’s website, its app and the everyday work behind them: orders, credit, collections and customer messages.",
+      "sys": [
+        [
+          "Going live",
+          "A website, an app and the workflows",
+          "Commerce setup",
+          "Gets a business online without starting from zero"
+        ],
+        [
+          "Getting paid",
+          "Credit given and money still to collect",
+          "Credit and collections automation",
+          "Keeps track of credit and follows up on collections"
+        ],
+        [
+          "Knowing what’s going on",
+          "Numbers spread across the business",
+          "AI insights",
+          "Turns business data into what needs attention"
+        ],
+        [
+          "Keeping customers informed",
+          "Messages and updates",
+          "Communication automation",
+          "Sends the routine messages"
+        ]
+      ],
+      "gap": [
+        "Building and growing EcomAI",
+        "To add: the systems used here"
+      ],
+      "shots": [
+        "orders",
+        "chat",
+        "leads"
+      ],
+      "next": [
+        "work-cerenone",
+        "CerenOne"
+      ],
+      "art": [
+        "orders"
+      ],
+      "side": "a",
+      "used": [
+        "Commerce setup",
+        "Credit and collections automation",
+        "AI insights",
+        "Communication automation"
+      ],
+      "usedGap": "To add: the systems used to build and grow it",
+      "quoteGap": "EcomAI client quote and name go here."
+    },
+    "work-cerenone": {
+      "k": "cer",
+      "name": "CerenOne",
+      "tag": "Client project, live on the App Store",
+      "line": "A wholesale ordering app for shops, restaurants, hotels and caterers to place bulk orders anytime.",
+      "url": "https://apps.apple.com/us/app/cerenone/id6758958090",
+      "urlT": "See it on the App Store",
+      "hero": [
+        "shop",
+        "track"
+      ],
+      "built": "A mobile app where business customers browse, choose quantities and place bulk orders at any hour.",
+      "sys": [
+        [
+          "Building and testing",
+          "Every release of the app",
+          "The development system",
+          "Sped up building and testing each release"
+        ]
+      ],
+      "gap": [
+        "More systems",
+        "To add: its name, and any others used"
+      ],
+      "shots": [
+        "shop",
+        "track"
+      ],
+      "next": [
+        "work-ecomai",
+        "EcomAI"
+      ],
+      "art": [
+        "shop",
+        "track"
+      ],
+      "side": "b",
+      "used": [
+        "The development system that sped up building and testing each release"
+      ],
+      "usedGap": "To add: its name and what it does",
+      "quoteGap": "CerenOne client quote and name go here."
+    }
+  },
+  "bookingUrl": "https://cal.com/amitav-panda-c6qrd9/15min",
+  "showPlaceholders": false
+}

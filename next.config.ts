@@ -1,6 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // The home page is the self-contained Labs page in app/labs.
+  async rewrites() {
+    return { beforeFiles: [{ source: '/', destination: '/labs' }], afterFiles: [], fallback: [] }
+  },
   images: {
     remotePatterns: [
       {
