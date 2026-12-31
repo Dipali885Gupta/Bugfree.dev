@@ -4,7 +4,6 @@ import {
   FileText, 
   FolderKanban, 
   MessageSquare,
-  TrendingUp,
   Eye
 } from 'lucide-react'
 import Link from 'next/link'
@@ -13,10 +12,9 @@ export default async function AdminDashboard() {
   const supabase = await createClient()
   
   // Fetch counts for dashboard stats
-  const [projectsResult, submissionsResult, processResult, faqResult] = await Promise.all([
+  const [projectsResult, submissionsResult, faqResult] = await Promise.all([
     supabase.from('projects').select('id', { count: 'exact', head: true }),
     supabase.from('contact_submissions').select('id', { count: 'exact', head: true }),
-    supabase.from('process_steps').select('id', { count: 'exact', head: true }),
     supabase.from('faq_items').select('id', { count: 'exact', head: true }),
   ])
 
@@ -38,14 +36,6 @@ export default async function AdminDashboard() {
       bgColor: 'bg-green-500/10',
     },
     {
-      name: 'Process Steps',
-      value: processResult.count || 0,
-      icon: TrendingUp,
-      href: '/admin/process',
-      color: 'text-purple-500',
-      bgColor: 'bg-purple-500/10',
-    },
-    {
       name: 'FAQ Items',
       value: faqResult.count || 0,
       icon: FileText,
@@ -56,7 +46,7 @@ export default async function AdminDashboard() {
   ]
 
   const quickActions = [
-    { name: 'Edit Hero Section', href: '/admin/hero', icon: Eye },
+    { name: 'View Home Page', href: '/', icon: Eye },
     { name: 'Manage Projects', href: '/admin/projects', icon: FolderKanban },
     { name: 'View Submissions', href: '/admin/submissions', icon: MessageSquare },
     { name: 'Site Settings', href: '/admin/settings', icon: LayoutDashboard },
@@ -73,7 +63,7 @@ export default async function AdminDashboard() {
       </div>
 
       {/* Stats Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {stats.map((stat) => {
           const Icon = stat.icon
           return (
@@ -118,45 +108,6 @@ export default async function AdminDashboard() {
         </div>
       </div>
 
-      {/* Getting Started */}
-      <div className="bg-card border border-border rounded-xl p-6">
-        <h2 className="text-xl font-semibold text-foreground mb-4">Getting Started</h2>
-        <div className="space-y-4">
-          <div className="flex items-start gap-4">
-            <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
-              <span className="text-primary-foreground font-semibold text-sm">1</span>
-            </div>
-            <div>
-              <h3 className="font-medium text-foreground">Set up your Supabase database</h3>
-              <p className="text-sm text-muted-foreground mt-1">
-                Run the SQL migration file in your Supabase dashboard to create all required tables.
-              </p>
-            </div>
-          </div>
-          <div className="flex items-start gap-4">
-            <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
-              <span className="text-primary-foreground font-semibold text-sm">2</span>
-            </div>
-            <div>
-              <h3 className="font-medium text-foreground">Configure environment variables</h3>
-              <p className="text-sm text-muted-foreground mt-1">
-                Add NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY to your .env.local file.
-              </p>
-            </div>
-          </div>
-          <div className="flex items-start gap-4">
-            <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
-              <span className="text-primary-foreground font-semibold text-sm">3</span>
-            </div>
-            <div>
-              <h3 className="font-medium text-foreground">Start managing content</h3>
-              <p className="text-sm text-muted-foreground mt-1">
-                Use the sidebar to navigate to different sections and update your landing page content.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
     </div>
   )
 }

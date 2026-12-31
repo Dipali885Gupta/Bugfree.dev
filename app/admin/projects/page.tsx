@@ -9,6 +9,7 @@ import { Loader2, Save, Eye, Plus, Trash2, ExternalLink, Image as ImageIcon, Upl
 import { toast } from 'sonner'
 import type { Project } from '@/lib/supabase/types'
 import Image from 'next/image'
+import { HomePageFields, type HomeValue } from './HomePageFields'
 
 type ProjectRow = Project & {
   slug?: string | null
@@ -25,6 +26,7 @@ type ProjectRow = Project & {
   metrics?: MetricItem[]
   hero_image_url?: string | null
   gallery_images?: string[] | null
+  home?: HomeValue | null
 }
 
 type MetricItem = { value: string; label: string }
@@ -165,6 +167,8 @@ export default function ProjectsPage() {
         hero_image_url: editingProject.hero_image_url || null,
         gallery_images: editingProject.gallery_images || null,
         metrics: parsedMetrics.length ? parsedMetrics : null,
+        // Sent only when the column exists or the box was edited, so saving works before the migration.
+        ...(editingProject.home !== undefined && { home: editingProject.home }),
       }
 
       if (editingProject.id) {
@@ -199,7 +203,12 @@ export default function ProjectsPage() {
       }
       setEditingProject(null)
     } catch (error) {
-      toast.error('Failed to save project')
+      const message = (error as { message?: string }).message ?? ''
+      toast.error(
+        message.includes("'home'")
+          ? 'Run supabase/add-project-home.sql in Supabase before saving the Home page box'
+          : 'Failed to save project'
+      )
       console.error(error)
     } finally {
       setIsSaving(false)
@@ -469,7 +478,7 @@ export default function ProjectsPage() {
         </div>
         <div className="flex items-center gap-3">
           <Button variant="outline" asChild>
-            <a href="/#projects" target="_blank">
+            <a href="/#work" target="_blank">
               <Eye className="w-4 h-4 mr-2" />
               Preview
             </a>
@@ -938,6 +947,12 @@ export default function ProjectsPage() {
                 </div>
                 <p className="text-xs text-muted-foreground">Optional client quote shown on the detail page</p>
               </div>
+
+              <HomePageFields
+                title={editingProject.title}
+                value={editingProject.home}
+                onChange={(home) => setEditingProject({ ...editingProject, home })}
+              />
 
               {/* Visibility Toggle */}
               <div className="flex items-center justify-between p-4 bg-muted/30 rounded-lg border border-border">

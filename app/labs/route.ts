@@ -3,6 +3,7 @@
 import { readFile } from "node:fs/promises"
 import path from "node:path"
 import { getHomeContent } from "@/lib/landing/data"
+import { applyText } from "@/lib/landing/text"
 
 export const dynamic = "force-dynamic"
 
@@ -15,10 +16,11 @@ export async function GET() {
     read("client.js"),
     getHomeContent(),
   ])
-  const data = JSON.stringify(content).replace(/</g, "\\u003c")
+  const { text, ...shown } = content
+  const data = JSON.stringify(shown).replace(/</g, "\\u003c")
   // Every "Book a free call" button opens the calendar in a new tab.
   const calendar = `href="${content.bookingUrl}" target="_blank" rel="noopener"`
-  const page = body.replaceAll('href="#book"', calendar)
+  const page = applyText(body, text).replaceAll('href="#book"', calendar)
 
   const html = `<!DOCTYPE html>
 <html lang="en">

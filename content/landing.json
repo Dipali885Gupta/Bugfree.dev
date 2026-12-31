@@ -204,43 +204,8 @@
     "work-ecomai": {
       "k": "eco",
       "name": "EcomAI",
-      "tag": "Our own product",
-      "line": "An AI-powered commerce and automation platform that helps businesses go live with a website, app and workflows fast.",
-      "url": "https://ecombharatai.com",
-      "urlT": "Visit EcomAI",
       "hero": [
         "orders"
-      ],
-      "built": "One system that brings together a business’s website, its app and the everyday work behind them: orders, credit, collections and customer messages.",
-      "sys": [
-        [
-          "Going live",
-          "A website, an app and the workflows",
-          "Commerce setup",
-          "Gets a business online without starting from zero"
-        ],
-        [
-          "Getting paid",
-          "Credit given and money still to collect",
-          "Credit and collections automation",
-          "Keeps track of credit and follows up on collections"
-        ],
-        [
-          "Knowing what’s going on",
-          "Numbers spread across the business",
-          "AI insights",
-          "Turns business data into what needs attention"
-        ],
-        [
-          "Keeping customers informed",
-          "Messages and updates",
-          "Communication automation",
-          "Sends the routine messages"
-        ]
-      ],
-      "gap": [
-        "Building and growing EcomAI",
-        "To add: the systems used here"
       ],
       "shots": [
         "orders",
@@ -255,38 +220,43 @@
         "orders"
       ],
       "side": "a",
-      "used": [
-        "Commerce setup",
-        "Credit and collections automation",
-        "AI insights",
-        "Communication automation"
-      ],
-      "usedGap": "To add: the systems used to build and grow it",
-      "quoteGap": "EcomAI client quote and name go here."
+      "quoteGap": "EcomAI client quote and name go here.",
+      "home": {
+        "tag": "Our own product",
+        "line": "EcomAI is an AI team that runs your business with you.",
+        "systems": [
+          "Software factory | You pass the idea. It picks the best design, builds it, tests it, fixes what fails in a loop and tests the whole flow. | Building the product",
+          "AI content team | Researches competitors and Meta ads for what is going viral, edits in our video studio, posts to Instagram and Facebook and replies to DMs. | Getting seen",
+          "AI distribution team | Finds ways to distribute, from on-field sales to partners who can join us. | Reaching customers"
+        ],
+        "story": [
+          "We’re building EcomAI into an AI team for any business, in India and the US. An owner shows us their business, gets a free audit, and the team starts doing the work. They talk to it, approve, and see the money it brought in.",
+          "- Manager: runs the others and tells you what was done and what’s next.",
+          "- Front desk: replies, orders and bookings.",
+          "- Sales and marketing: follow-ups, offers and winning back customers.",
+          "- Content: competitor research, posts, reels, editing, DMs and ads.",
+          "- Money: payment reminders, collections and accounts.",
+          "- Store keeper: stock and supplier orders.",
+          "- Delivery: order tracking, COD and returns.",
+          "- Builder: changes your website or app when you ask.",
+          "We build the parts every business needs first, then the extra parts for restaurants, distributors and clinics. Your website, app, orders, stock and invoices are already there; most of the team is still to be built."
+        ],
+        "links": [
+          "Visit EcomAI | https://ecombharatai.com"
+        ],
+        "screens": [
+          "/work/ecomai/assistant.jpg",
+          "/work/ecomai/insights.jpg",
+          "/work/ecomai/collections.png"
+        ]
+      }
     },
     "work-cerenone": {
       "k": "cer",
       "name": "CerenOne",
-      "tag": "Client project, live on the App Store",
-      "line": "A wholesale ordering app for shops, restaurants, hotels and caterers to place bulk orders anytime.",
-      "url": "https://apps.apple.com/us/app/cerenone/id6758958090",
-      "urlT": "See it on the App Store",
       "hero": [
         "shop",
         "track"
-      ],
-      "built": "A mobile app where business customers browse, choose quantities and place bulk orders at any hour.",
-      "sys": [
-        [
-          "Building and testing",
-          "Every release of the app",
-          "The development system",
-          "Sped up building and testing each release"
-        ]
-      ],
-      "gap": [
-        "More systems",
-        "To add: its name, and any others used"
       ],
       "shots": [
         "shop",
@@ -301,11 +271,26 @@
         "track"
       ],
       "side": "b",
-      "used": [
-        "The development system that sped up building and testing each release"
-      ],
-      "usedGap": "To add: its name and what it does",
-      "quoteGap": "CerenOne client quote and name go here."
+      "quoteGap": "CerenOne client quote and name go here.",
+      "home": {
+        "tag": "Client project, live on the App Store and Google Play",
+        "line": "A wholesale ordering app for shops, restaurants, hotels and caterers to place bulk orders anytime.",
+        "systems": [
+          "Software factory | Builds and tests each release, and we keep running it to find and fix issues fast. | Building and fixing",
+          "Design system | Refines the design and keeps every screen consistent. | Design"
+        ],
+        "story": [
+          "A mobile app where business customers browse, choose quantities and place bulk orders at any hour."
+        ],
+        "links": [
+          "App Store | https://apps.apple.com/us/app/cerenone/id6758958090",
+          "Google Play | https://play.google.com/store/apps/details?id=com.ceren.ceren"
+        ],
+        "screens": [
+          "/work/cerenone/shop.jpg",
+          "/work/cerenone/cart.jpg"
+        ]
+      }
     }
   },
   "bookingUrl": "https://cal.com/amitav-panda-c6qrd9/15min",

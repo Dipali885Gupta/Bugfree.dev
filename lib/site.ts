@@ -15,9 +15,9 @@ export const SITE = {
 } as const
 
 export const NAV_LINKS = [
-  { name: "Services", href: "/#services" },
+  { name: "Services", href: "/#systems" },
   { name: "Work", href: "/projects" },
   { name: "Partners", href: "/partners" },
-  { name: "Process", href: "/#process" },
+  { name: "Process", href: "/#how" },
   { name: "FAQ", href: "/#faq" },
 ] as const

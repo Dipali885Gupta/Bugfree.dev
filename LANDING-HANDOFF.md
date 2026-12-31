@@ -25,7 +25,7 @@ Branch: `feature/landing-labs`. Not merged, not live in production. Review it fi
 | Settings | Booking link |
 | FAQ (under Contact), once it has active entries | Replaces the whole FAQ |
 | Product preview cards with an image | "Screens we ship" slider |
-| Projects with a tag like `AI: Lead scoring` | A panel in "What we built" |
+| Projects, "Home page" box (run `supabase/add-project-home.sql` once) | Its panel in "What we built" and its story |
 | Testimonials whose company equals a project title | The quote on that panel |
 
 Headline, prices, founder section and teams still come from `content/landing.json`.
@@ -45,7 +45,7 @@ Headline, prices, founder section and teams still come from `content/landing.jso
 ## How we go forward
 
 1. Run the branch (`npm install`, `npm run dev`) with your own `.env`, and review on desktop and phone.
-2. Add admin data: `AI:` tags on projects, testimonials matched by company name, FAQ entries.
+2. Add admin data: run `supabase/add-project-home.sql`, testimonials matched by company name, FAQ entries.
 3. Move headline, prices and founder section into admin if you want to edit them there.
 4. Run one full design factory round on the page.
 5. Merge to `main` when you are happy. That deploys production.

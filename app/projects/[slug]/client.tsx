@@ -363,7 +363,7 @@ export default function ProjectDetailClient({ project, prevProject, nextProject 
                     </svg>
                   </ProjectUrlLink>
                 )}
-                <Link href="/#contact" className="btn btn-primary">
+                <Link href="/#book" className="btn btn-primary">
                   Start a conversation
                   <svg
                     className="h-4 w-4 ml-2"
