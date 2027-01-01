@@ -256,6 +256,7 @@ h1 span{display:block;width:fit-content;padding-bottom:.06em}
 .door>p:first-child{font-weight:700}
 .door>p{max-width:36ch}
 .door .btn{margin-top:8px}
+.door .alt{font-weight:700;color:inherit;text-decoration:underline;text-decoration-color:var(--teal);text-decoration-thickness:2px;text-underline-offset:5px;padding:8px 0}
 .door.fo{left:var(--gut);width:calc(50cqw - var(--gut) - 150px)}
 .door.g{right:var(--gut);width:calc(50cqw - var(--gut) - 158px);color:#dbe4ee}.door.g h3,.door.g>p:first-child{color:#fff}
 .price{display:grid;grid-template-columns:.8fr 1.15fr 1.15fr;margin-top:clamp(36px,4cqw,56px)}
